@@ -12,7 +12,6 @@ def get_client():
         client = AsyncIOMotorClient(MONGO_URI)
     return client
 
-
 def get_db():
     return get_client()[DB_NAME]
 
